@@ -1,0 +1,38 @@
+/* ini untuk tag */
+@font-face {
+    font-family: 'Rait';
+    src: url('Dirtylane.otf') format('opentype');
+    /* src: url('Dirtylane.ttf') format('truetype'); */
+}
+
+body{
+    background-color: aliceblue;
+}
+
+.judul {
+    font-family: 'Rait';
+    color: rgb(93, 93, 254);
+    font-size: 150px;
+}
+
+
+
+.pertama {
+    background-color: aqua;
+    color: #fe0606;
+    text-align: center;
+    /* belajar margin */
+
+    /* margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px; */
+
+    margin : 10px 15px 20px 25px;
+}
+
+.kedua {
+    background-color: beige;
+    color: #716de9;
+    padding: 10px 15px 20px 25px;
+}
